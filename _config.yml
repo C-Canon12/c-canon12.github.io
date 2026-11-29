@@ -1,17 +1,14 @@
 lang: en
-title: Shivraj Shere
-copyright: © 2024. All rights reserved.
+title: C_Canon12
+description: Electromechanical & robotics R&D engineer. Teleoperation, tactile sensing, IoT hardware. Concept to FEA/CFD to prototype to product.
+copyright: © C_Canon12. All rights reserved.
 
-url: "https://shivrajshere.github.io"
+url: "https://c-canon12.github.io"
 baseurl: ""
 
 author:
-  name: Shivraj
-  social:
-    - [github, shivrajshere]
-    - [email, shivrajshere4@gmail.com]
+  name: C_Canon12
 
 plugins:
   - jekyll-feed
   - jekyll-seo-tag
-
