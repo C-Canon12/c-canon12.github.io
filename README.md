@@ -15,4 +15,4 @@ Built as a **vanilla Jekyll** site:
 bundle install
 bundle exec jekyll serve
 ```
-Deployed to **GitHub Pages** from `main` via the workflow in `.github/workflows/jekyll.yml`.
+Deployed to **GitHub Pages** directly from the `main` branch.
