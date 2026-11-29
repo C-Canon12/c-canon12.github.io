@@ -1,28 +1,18 @@
-# Shivraj Shere | Professional Portfolio
+# C_Canon12 | Engineering Portfolio
 
-> Robotics Engineer & Product Designer
+> Electromechanical & Robotics R&D Engineer
 
-This repository contains the source code for my professional portfolio, built on a robust, full-width **Vanilla Jekyll** architecture.
+Source for [c-canon12.github.io](https://c-canon12.github.io): remote-handling robotics, tactile sensing, IoT hardware, additive manufacturing and simulation-driven design.
 
-## Overview
-The portfolio is designed to showcase my work at the intersection of mechanical precision and intelligent autonomy. It highlights my core competencies in:
-- **Mechanical Design & CAD:** SOLIDWORKS, FEA, CATIA V5
-- **IoT & Robotics:** ROS, Motion Planning, Computer Vision
-- **Intelligent Systems:** Automation, Data Integration, Applied Machine Learning
+## Structure
+Built as a **vanilla Jekyll** site:
+- **`_layouts/default.html`**: single HTML skeleton shared by every page
+- **`assets/css/custom.css`**: responsive, full-viewport CSS grid layout with a dark "glow/glass" theme driven by CSS variables
+- **`_data/`**: content kept in YAML (`projects.yml`, `publications.yml`) and rendered with Liquid
 
-## Architecture
-This project is built as a **vanilla Jekyll site** for maximum performance and layout flexibility:
-- **`_layouts/default.html`**: The unified, single-source HTML skeleton.
-- **`assets/css/custom.css`**: A ground-up responsive, full-viewport CSS grid layout utilizing modern CSS variables for a "Glow/Glassmorphic" dark aesthetic.
-- **`_data/`**: Content decoupling via YAML data files (`projects.yml`, `publications.yml`, `blog.yml`), dynamically iterated using Liquid templating.
-
-## Setup & Deployment
-Run this locally with standard Ruby/Jekyll:
+## Run locally
 ```bash
 bundle install
 bundle exec jekyll serve
 ```
-Site is fully configured for automated **GitHub Pages** deployment from the `main` branch.
-
----
-*Built with engineering precision. © 2026 Shivraj Shere.*
+Deployed to **GitHub Pages** from `main` via the workflow in `.github/workflows/jekyll.yml`.
