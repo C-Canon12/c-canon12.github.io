@@ -1,6 +1,40 @@
-- title: "Cancer Detection Tool for Minimal Invasive Surgery"
+- title: "Teleoperated Robotics Platform for Nuclear Decommissioning"
+  tags: ["Teleoperation", "Image Processing", "Nuclear"]
+  description: "Electromechanical design for a teleoperated robotics platform used in nuclear decommissioning at IVY Tech. Work covered the mechanical platform, image processing for remote operation, aerodynamic enhancements and remote-ops safety, taken from CAD through prototyping to compliance validation."
+  highlights:
+    - "Teleoperated platform design for hazardous environments"
+    - "Image processing for remote operation"
+    - "Aerodynamic enhancements"
+    - "Full lifecycle: CAD → prototyping → compliance validation"
+
+- title: "ORiV: Industrial IoT Environmental Sensor"
+  tags: ["IoT Hardware", "Enclosure Design", "Field Validation"]
+  description: "ORiV is an AI/IoT platform for digital lean process optimisation in manufacturing. My work covered the mechanical side of its environmental sensor: mechanical design, full enclosure development, the sensor mounting system and environmental / field validation."
+  highlights:
+    - "Mechanical design and full enclosure development"
+    - "Sensor mounting system"
+    - "Environmental and field validation"
+
+- title: "CONISSUS: 3D Concrete Printing R&D"
+  tags: ["Additive Manufacturing", "UKRI-funded", "IoT Monitoring"]
+  description: "Additive manufacturing R&D on CONISSUS, a UKRI-funded India–UK collaborative project for industrial sustainability. The consortium integrated power ultrasound and an IoT structural-health monitoring platform with construction-scale 3D printing."
+  highlights:
+    - "UKRI India–UK collaborative R&D"
+    - "Construction-scale additive manufacturing"
+    - "Integrated IoT structural-health monitoring"
+
+- title: "Topology-Optimised Lightweight Bracket"
+  tags: ["Topology Optimisation", "FEA", "Additive Manufacturing"]
+  description: "Starting from a baseline bracket, topology optimisation removed material while preserving load paths, and simulation validated the result as stiffer, lighter and ready for additive manufacturing."
+  highlights:
+    - "Mass: 48.69 g → 23.77 g (−51%)"
+    - "Volume: −57%"
+    - "Max stress: 149.7 MPa → 178.1 MPa (within limits)"
+    - "Displacement: 0.0404 mm → 0.0088 mm (stiffer design)"
+
+- title: "Cancer Detection Tool for Minimally Invasive Surgery"
   tags: ["Medical Robotics", "ISO 13485", "MIS"]
-  description: "A bespoke cancer detection tool designed for use in Minimal Invasive Surgery (MIS). The tool measures tissue stiffness via tactile feedback to help surgeons identify potentially cancerous tissue in real time — reducing the need for traditional biopsy. Designed to ISO 13485 medical device standards with full hazard and risk analysis."
+  description: "A bespoke cancer detection tool designed for use in Minimally Invasive Surgery (MIS). The tool measures tissue stiffness via tactile feedback to help surgeons identify potentially cancerous tissue in real time, reducing the need for traditional biopsy. Designed to ISO 13485 medical device standards with full hazard and risk analysis."
   image: "/assets/img/cancer_detection_project_1775165852653.png"
   alt: "Cancer Detection Tool Design"
   highlights:
@@ -15,14 +49,14 @@
   image: "/assets/img/teleoperated_robot_part2_1775165898246.png"
   alt: "Tele-operated Injection Robot"
   highlights:
-    - "Initial Design & Prototype — mechanical frame and joint layout"
+    - "Initial Design & Prototype: mechanical frame and joint layout"
     - "Actuator integration and control system wiring"
     - "Isometric, Bottom & Top view assemblies"
     - "Sterile drug cartridge delivery sub-assembly"
 
 - title: "High-Precision Gearbox Design"
   tags: ["Mechanical Design", "FEA / ANSYS", "CATIA V5"]
-  description: "High-precision gearbox engineered for robotic joint actuation — from initial conceptualization through full CAD modelling, gear ratio calculations, tolerance analysis, and Finite Element Analysis (FEA). Optimized for load distribution and minimal backlash in robotic motion control applications."
+  description: "High-precision gearbox engineered for robotic joint actuation, from initial concept through full CAD modelling, gear ratio calculations, tolerance analysis, and Finite Element Analysis (FEA). Optimised for load distribution and minimal backlash in robotic motion control applications."
   image: "/assets/img/gearbox_and_style_1775165960615.png"
   alt: "Gearbox Design"
   highlights:
@@ -30,14 +64,3 @@
     - "FEA simulation in ANSYS for stress concentration"
     - "Full BOM and manufacturing drawings in CATIA V5"
     - "Backlash tolerance < 0.05°"
-
-- title: "Sensor Mounting System & Product Design"
-  tags: ["Product Design", "Contextual Design", "Human Factors"]
-  description: "A sensor mounting system designed for environmental monitoring platforms (linked to the ORiV project at IVY TECH). Applied a structured product design process across four core pillars."
-  image: "/assets/img/cancer_detection_project_1775165852653.png"
-  alt: "Sensor Mounting Design"
-  highlights:
-    - "Contextualisation of Knowledge"
-    - "Praxis & Technique"
-    - "Critical Thinking"
-    - "Research & Communication"
