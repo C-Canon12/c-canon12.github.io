@@ -1,0 +1,29 @@
+---
+layout: default
+---
+<div class="pg-wrapper">
+  <aside class="pg-sidebar">
+    <div class="sidebar-card">
+      <span class="section-tag">// Navigation</span>
+      <nav class="sidebar-nav">
+        <a href="/" class="sidebar-link no-push-state no-mark">← Home</a>
+        <a href="/projects/" class="sidebar-link no-push-state no-mark">Projects</a>
+        <a href="/publications/" class="sidebar-link no-push-state no-mark">Publications</a>
+        <a href="/blog/" class="sidebar-link no-push-state no-mark active">Blog</a>
+      </nav>
+    </div>
+  </aside>
+
+  <main class="pg-content">
+    <div class="glass-card">
+      <h1 style="margin-bottom: 0.5rem; letter-spacing: -1px;">{{ page.title }}</h1>
+      <div style="margin-bottom: 2.5rem; color: var(--text-muted); font-size: 0.9rem; font-family: var(--font-mono);">
+        {{ page.date | date: "%B %d, %Y" }} {% if page.author %} • {{ page.author }}{% endif %}
+      </div>
+      
+      <div class="project-desc">
+        {{ content }}
+      </div>
+    </div>
+  </main>
+</div>
