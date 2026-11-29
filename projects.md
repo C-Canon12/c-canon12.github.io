@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Projects — Shivraj Shere
+title: Projects
 permalink: /projects/
 ---
 
@@ -12,33 +12,34 @@ permalink: /projects/
         <a href="/" class="sidebar-link no-push-state no-mark">← Home</a>
         <a href="/projects/" class="sidebar-link no-push-state no-mark active">Projects</a>
         <a href="/publications/" class="sidebar-link no-push-state no-mark">Publications</a>
-        <a href="/blog/" class="sidebar-link no-push-state no-mark">Blog</a>
-        <a href="https://github.com/shivrajshere" target="_blank" class="sidebar-link no-push-state no-mark">GitHub ↗</a>
+        <a href="https://github.com/C-Canon12" target="_blank" class="sidebar-link no-push-state no-mark">GitHub ↗</a>
       </nav>
     </div>
     <div class="sidebar-card" style="margin-top: 1.5rem;">
       <span class="section-tag">// Skills Used</span>
       <div style="margin-top: 1rem; display: flex; flex-wrap: wrap; gap: 0.4rem;">
+        <span class="card-tag">SOLIDWORKS</span>
         <span class="card-tag">CATIA V5</span>
+        <span class="card-tag">Siemens NX</span>
         <span class="card-tag">ANSYS FEA</span>
-        <span class="card-tag">SolidWorks</span>
-        <span class="card-tag">OpenCV</span>
+        <span class="card-tag">CFD</span>
+        <span class="card-tag">Topology Optimisation</span>
+        <span class="card-tag">DFMA</span>
         <span class="card-tag">ISO 13485</span>
-        <span class="card-tag">Wireless</span>
       </div>
     </div>
   </aside>
 
   <main class="pg-content">
     <div class="pg-header reveal">
-      <span class="section-tag">// Engineering Portfolio · Mechanical Designs · Robotics</span>
+      <span class="section-tag">// Industry R&amp;D · Medical Robotics · Mechanical Design</span>
       <h1>Projects &amp;<br>Mechanical Designs</h1>
-      <p class="pg-lead">"Good design is like a refrigerator — when it works, no one notices, but when it doesn't, it sure stinks." — Irene Au</p>
+      <p class="pg-lead">Concept → CAD → FEA / CFD → prototype → test → product.</p>
     </div>
 
     {% for project in site.data.projects %}
     <div class="project-detail-card glass-card reveal">
-      <div class="project-detail-top">
+      <div class="project-detail-top"{% unless project.image %} style="grid-template-columns: 1fr;"{% endunless %}>
         <div class="project-detail-info">
           <div class="project-tags">
             {% for tag in project.tags %}
@@ -55,13 +56,13 @@ permalink: /projects/
           </ul>
           {% endif %}
         </div>
+        {% if project.image %}
         <div class="project-detail-img">
           <img src="{{ project.image }}" alt="{{ project.alt }}">
         </div>
+        {% endif %}
       </div>
     </div>
     {% endfor %}
   </main>
 </div>
-
-
