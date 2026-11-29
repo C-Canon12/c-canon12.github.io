@@ -1,15 +1,23 @@
-- title: "Smart Rumble Strips for Road Safety"
-  journal: "IJSRD"
-  volume: "Vol. 7 Issue 11"
-  date: "January 2020"
-  url: "https://www.ijsrd.com"
-  keywords: ["IoT", "Road Safety", "Embedded Systems", "Vehicle Dynamics"]
-  description: "Designing an IoT-enabled active rumble strip system that detects sharp cornering and hilly road conditions, triggering alerts and speed governors to prevent vehicle overturning. The system uses embedded sensors to differentiate between safe road manoeuvres and potentially dangerous situations. Awarded best paper prize at institute level."
+- title: "ELTac: A Vision-Based Electroluminescent Tactile Sensing Skin for Force Localization and Magnitude Estimation"
+  journal: "IEEE Sensors Journal"
+  volume: "Vol. 24, No. 5, pp. 6846–6855"
+  date: "2024"
+  url: "https://doi.org/10.1109/JSEN.2024.3354290"
+  keywords: ["Tactile Sensing", "Electroluminescence", "Computer Vision", "Human–Robot Interaction"]
+  description: "Co-author. A large-area tactile sensing skin for robot manipulators: contact produces a change in electroluminescent light that a camera reads to localise the contact point and estimate force magnitude. Aimed at intuitive human–robot interaction tasks such as guidance and demonstration."
 
 - title: "Automated Medical Vending Machine"
   journal: "IJSRD"
   volume: "Vol. 8 Issue 6"
   date: "September 2020"
-  url: "https://www.ijsrd.com"
+  url: ""
   keywords: ["Automation", "Medical Devices", "Electromechanical", "Accessibility"]
   description: "Design and development of a contactless, automated drug dispensing system for pharmacies and public medical points. The machine integrates a prescription verification system with electromechanical dispensing modules, reducing human error and improving accessibility for elderly and rural populations."
+
+- title: "Smart Rumble Strips for Road Safety"
+  journal: "IJSRD"
+  volume: "Vol. 7 Issue 11"
+  date: "January 2020"
+  url: ""
+  keywords: ["IoT", "Road Safety", "Embedded Systems", "Vehicle Dynamics"]
+  description: "Designing an IoT-enabled active rumble strip system that detects sharp cornering and hilly road conditions, triggering alerts and speed governors to prevent vehicle overturning. The system uses embedded sensors to differentiate between safe road manoeuvres and potentially dangerous situations. Awarded best paper prize at institute level."
